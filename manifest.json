@@ -1,6 +1,6 @@
 {
   "organisation": "Zib Digital",
-  "updated": "2026-10-07",
+  "updated": "2026-12-09",
   "base_url": "https://raw.githubusercontent.com/zibdigitalnz/zib-brand-assets/main",
   "how_to_build_url": "base_url + '/' + file",
   "icons": {
@@ -117,6 +117,46 @@
       "width": 1442,
       "height": 300,
       "url": "https://raw.githubusercontent.com/zibdigitalnz/zib-brand-assets/main/logos/zib/zib-wordmark-white.png"
+    },
+    {
+      "id": "catalyst-ai-wordmark-black",
+      "name": "Catalyst AI wordmark (catalyst ai. by zib digital)",
+      "file": "logos/catalyst/catalyst-ai-wordmark-black.png",
+      "type": "catalyst",
+      "suits_background": "light backgrounds",
+      "usage": "Logo for Catalyst AI, Zib Digital's own AI technology stack. Use on slides, ads and pages about Catalyst AI, never in place of the Zib Digital logo. Keep 'by zib digital' attached; 'ai.' stays Catalyst cyan #00D5FE.",
+      "url": "https://raw.githubusercontent.com/zibdigitalnz/zib-brand-assets/main/logos/catalyst/catalyst-ai-wordmark-black.png",
+      "width": 1600,
+      "height": 346
+    },
+    {
+      "id": "catalyst-ai-wordmark-black-svg",
+      "name": "Catalyst AI wordmark (catalyst ai. by zib digital)",
+      "file": "logos/catalyst/catalyst-ai-wordmark-black.svg",
+      "type": "catalyst",
+      "suits_background": "light backgrounds",
+      "usage": "Logo for Catalyst AI, Zib Digital's own AI technology stack. Use on slides, ads and pages about Catalyst AI, never in place of the Zib Digital logo. Keep 'by zib digital' attached; 'ai.' stays Catalyst cyan #00D5FE.",
+      "url": "https://raw.githubusercontent.com/zibdigitalnz/zib-brand-assets/main/logos/catalyst/catalyst-ai-wordmark-black.svg"
+    },
+    {
+      "id": "catalyst-ai-wordmark-white",
+      "name": "Catalyst AI wordmark (catalyst ai. by zib digital)",
+      "file": "logos/catalyst/catalyst-ai-wordmark-white.png",
+      "type": "catalyst",
+      "suits_background": "dark backgrounds",
+      "usage": "Logo for Catalyst AI, Zib Digital's own AI technology stack. Use on slides, ads and pages about Catalyst AI, never in place of the Zib Digital logo. Keep 'by zib digital' attached; 'ai.' stays Catalyst cyan #00D5FE.",
+      "url": "https://raw.githubusercontent.com/zibdigitalnz/zib-brand-assets/main/logos/catalyst/catalyst-ai-wordmark-white.png",
+      "width": 1600,
+      "height": 346
+    },
+    {
+      "id": "catalyst-ai-wordmark-white-svg",
+      "name": "Catalyst AI wordmark (catalyst ai. by zib digital)",
+      "file": "logos/catalyst/catalyst-ai-wordmark-white.svg",
+      "type": "catalyst",
+      "suits_background": "dark backgrounds",
+      "usage": "Logo for Catalyst AI, Zib Digital's own AI technology stack. Use on slides, ads and pages about Catalyst AI, never in place of the Zib Digital logo. Keep 'by zib digital' attached; 'ai.' stays Catalyst cyan #00D5FE.",
+      "url": "https://raw.githubusercontent.com/zibdigitalnz/zib-brand-assets/main/logos/catalyst/catalyst-ai-wordmark-white.svg"
     },
     {
       "id": "claude-symbol",

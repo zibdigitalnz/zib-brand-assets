@@ -10,6 +10,7 @@ Official logos, icons and brand brief for Zib Digital. This repository is the so
 
 ## Folders
 - `logos/zib/` — Zib Digital logos (wordmark, monogram, master statement, descriptor lockup, favicon), black and white versions.
+- `logos/catalyst/` — the Catalyst AI logo ("catalyst ai. by zib digital"), black and white versions, SVG and PNG. For Catalyst AI material only.
 - `logos/platforms/` — third-party platform logos (Google Ads, Meta, Facebook, Instagram, ChatGPT/OpenAI, Claude, Gemini, Copilot). Use unmodified.
 - `icons/` — the Zib icon library (110 icons) in badge, white and dark versions, SVG and PNG. See `icons/icon-index.csv`.
 

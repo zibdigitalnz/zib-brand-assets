@@ -176,6 +176,15 @@ Icon rules: one icon per card, never decorative clutter, never mixed with third-
 - Never stretch, rotate, add effects, outline, or place on busy imagery.
 - **Favicon / profile image:** the zd. square (1024px) for social profile pictures and the website favicon.
 
+### Catalyst AI logo
+
+Catalyst AI is Zib Digital's own AI technology stack. Its logo is the wordmark "catalyst ai." with "by zib digital" set underneath, right-aligned. Files: `logos/catalyst/catalyst-ai-wordmark-white` (dark backgrounds) and `catalyst-ai-wordmark-black` (light backgrounds), in SVG and PNG.
+
+- Use it only on slides, ads and pages about Catalyst AI. It never replaces the Zib Digital logo, which still appears in its usual place.
+- "ai." is always Catalyst cyan #00D5FE. This colour belongs to the Catalyst AI logo only; use Bright Teal #12C7D3 for everything else.
+- Keep "by zib digital" attached to the wordmark. Never type "catalyst ai." out as styled text or redraw it; if the file can't be loaded, use a labelled placeholder (`[CATALYST AI LOGO HERE: white]`).
+- Clear space: the height of the "a" on every side. Minimum size: 200px wide on a 1920 slide, so "by zib digital" stays readable.
+
 ### Where to get the files
 
 Official logos, icons, this brief and the tokens file are hosted at https://github.com/zibdigitalnz/zib-brand-assets. Read `manifest.json` in that repository: it lists every logo with its direct URL, the background it suits (white versions for dark, black for light) and usage notes. Never recreate a logo.

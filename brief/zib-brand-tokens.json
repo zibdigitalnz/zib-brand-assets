@@ -286,5 +286,20 @@
       ]
     },
     "checkedYear": 2025
+  },
+  "subBrands": {
+    "catalystAI": {
+      "name": "Catalyst AI",
+      "logoText": "catalyst ai. by zib digital",
+      "description": "Zib Digital's own proprietary AI technology stack. Positioned as people first, accelerated by AI.",
+      "colours": {
+        "catalystCyan": "#00D5FE"
+      },
+      "logos": {
+        "dark": "logos/catalyst/catalyst-ai-wordmark-white.png",
+        "light": "logos/catalyst/catalyst-ai-wordmark-black.png"
+      },
+      "rules": "Use only on material about Catalyst AI. The Zib Digital logo still appears as normal. 'ai.' is always Catalyst cyan #00D5FE; it is not Bright Teal and is used only inside the Catalyst AI logo. Never redraw, type it out as text, or separate 'by zib digital'."
+    }
   }
 }
